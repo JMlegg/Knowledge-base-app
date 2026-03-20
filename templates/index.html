@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Knowledge Base</title>
+</head>
+<body>
+    <h1>Knowledge Base</h1>
+
+    {% for article in articles %}
+        <p>
+            <a href="/article/{{ article.id }}">
+                {{ article.title }}
+            </a>
+            ({{ article.category }})
+        </p>
+    {% endfor %}
+</body>
+</html>
